@@ -1,0 +1,74 @@
+# Ignore binary files
+program
+
+# Ignore object files
+*.o
+
+# Ignore build directories
+obj/
+build/
+
+# Ignore temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+*.swo
+
+# Ignore compiled Python files (if any)
+__pycache__/
+*.pyc
+
+# Ignore dataset files
+datasets/
+
+# Ignore IDE-specific files
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore generated files
+*.npy
+*.npz
+
+# Ignore configuration files
+config.txt
+
+# Ignore binary files
+program
+
+# Ignore object files
+*.o
+
+# Ignore build directories
+obj/
+build/
+
+# Ignore temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+*.swo
+
+# Ignore compiled Python files (if any)
+__pycache__/
+*.pyc
+
+# Ignore dataset files
+datasets/
+
+# Ignore IDE-specific files
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore generated files
+*.npy
+*.npz
+
+#
